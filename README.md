@@ -29,6 +29,7 @@ A responsive task management web application built with **React**, **Tailwind CS
   * **Edit & Delete:** Inline task editing and individual task deletion.
   * **Clear All:** Reset the entire list in one click with the **Remove All** action.
 * **Fully Responsive Layout:** Adapts seamlessly from a two-column desktop layout to a clean, stacked mobile view.
+* **Persistent Local Storage:** Automatically saves all tasks and completion states in the browser's `localStorage`, keeping your list intact across page reloads.
 
 ---
 
